@@ -1,12 +1,4 @@
-# Recall — Project Task
-
-This wiki holds the **official project task description** for the Recall
-application (KTU course T120B165 *Saityno taikomųjų programų projektavimas*).
-The repository README links here.
-
----
-
-## Project task
+# Project task
 
 **Recall** – internetinė aplikacija mokymosi procesui palengvinti, pritaikant
 pasikartojančiais intervalais rodomas klausimų ir atsakymų korteles
